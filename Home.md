@@ -24,8 +24,9 @@ The contents of the logs are divided into system logs, security logs and busines
 * System logs focus on system reboot, process anomalies and other related information, signals, stacks, etc. 
 * Security log recording devices are attacked, access configuration records.
 * Business logs record necessary network transmission information (can not record privacy-related user information, such as User ID numbers, URLs, etc.).
-
+Note: Considering reducing server pressure, minimize the amount of log records
 ### question
+
 
 
 
