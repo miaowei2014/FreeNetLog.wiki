@@ -14,7 +14,7 @@ Logging information for E3-2 devices
 * concurrent storage of logs may have a greater impact on the log server and have a greater impact.
 
 ### Net Architecture 
-![architecture](https://github.com/miaowei2014/FreeNetLog/blob/master/wikipic/scene01.png)
+![architecture](https://github.com/miaowei2014/FreeNetLog/blob/master/wikipic/arch01.png)
 
 
 ### Log content
