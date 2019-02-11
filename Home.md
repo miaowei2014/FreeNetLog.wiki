@@ -6,7 +6,7 @@ Welcome to the FreeNetLog wiki!
 * Combine network data and machine learning to tap potential value.
 
 ### Scenario analysis
-
+![](FreeNetLog/wikipic/scene01.png)
 
 ### Net Architecture 
 
