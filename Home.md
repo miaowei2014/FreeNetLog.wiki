@@ -11,8 +11,8 @@ Logging information for E3-2 devices
 **Features**
 * More net equipment to be monitored
 * Most of the equipment to be monitored are LINUX/C network devices.
-* Although the requirement of real-time and reliability of log data is not high, information security must be considered.
-* At some point, there may be concurrent storage of logs, which will have a greater impact on the log server and thus have a greater impact.
+* information security is more important than real-time and reliability of log data to be recorded.
+* concurrent storage of logs may have a greater impact on the log server and have a greater impact.
 
 ### Net Architecture 
 
