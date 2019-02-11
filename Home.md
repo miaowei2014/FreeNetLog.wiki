@@ -9,7 +9,7 @@ Welcome to the FreeNetLog wiki!
 Logging information for E3-2 devices
 ![scene](https://raw.githubusercontent.com/miaowei2014/FreeNetLog/master/wikipic/scene01.png)
 **Features**
-* More net equipment to be monitored
+* Compared with servers, there are more network devices to be recorded.
 * Most of the equipment to be monitored are LINUX/C network devices.
 * information security is more important than real-time and reliability of log data to be recorded.
 * concurrent storage of logs may have a greater impact on the log server and have a greater impact.
