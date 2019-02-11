@@ -7,6 +7,10 @@ Welcome to the FreeNetLog wiki!
 
 ### Scenario analysis
 ![scene](https://raw.githubusercontent.com/miaowei2014/FreeNetLog/master/wikipic/scene01.png)
+**Features**
+* More net equipment to be monitored
+* Most of the equipment to be monitored are LINUX/C network devices.
+* Although the requirement of real-time and reliability of log data is not high, information security must be considered.
 
 ### Net Architecture 
 
