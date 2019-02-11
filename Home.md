@@ -13,7 +13,7 @@ Logging information for E3-2 devices
 * information security is more important than real-time and reliability of log data to be recorded.
 * concurrent storage of logs may have a greater impact on the log server and have a greater impact.
 
-### Net Architecture 
+### Net Architecture * 
 ![architecture](https://github.com/miaowei2014/FreeNetLog/blob/master/wikipic/arch01.png)
 * Syslog is compared to other tools (for example. Nxlog), which occupies less resources, is more suitable for network devices, but its security is insufficient, so it needs to be supplemented with SSL encryption.
 * Considering that there may be too many concurrent logs to be recorded at some time, which may lead to log loss, Redis log server is introduced.
@@ -21,8 +21,9 @@ Logging information for E3-2 devices
 
 ### Log content
 The contents of the logs are divided into system logs, security logs and business logs. 
-* System logs focus on system reboot, process anomalies and other related information, signals, stacks, symbol tables, etc. Security log recording devices are attacked, access configuration records; 
-* Business logs record necessary network transmission information (can not record privacy-related user information, such as numbers, access URLs, etc.)
+* System logs focus on system reboot, process anomalies and other related information, signals, stacks, etc. 
+* Security log recording devices are attacked, access configuration records.
+* Business logs record necessary network transmission information (can not record privacy-related user information, such as User ID numbers, URLs, etc.).
 
 ### question
 
