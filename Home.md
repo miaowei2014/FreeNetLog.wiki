@@ -6,6 +6,7 @@ Welcome to the FreeNetLog wiki!
 * Combine network data and machine learning to tap potential value.
 
 ### Scenario analysis
+Logging information for E3-2 devices
 ![scene](https://raw.githubusercontent.com/miaowei2014/FreeNetLog/master/wikipic/scene01.png)
 **Features**
 * More net equipment to be monitored
