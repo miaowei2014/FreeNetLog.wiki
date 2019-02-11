@@ -20,7 +20,9 @@ Logging information for E3-2 devices
 * multiple master node for Logstash and elasticsearch service, and make use of Dockers for expansion, upgrade and maintenance.
 
 ### Log content
-
+The contents of the logs are divided into system logs, security logs and business logs. 
+* System logs focus on system reboot, process anomalies and other related information, signals, stacks, symbol tables, etc. Security log recording devices are attacked, access configuration records; 
+* Business logs record necessary network transmission information (can not record privacy-related user information, such as numbers, access URLs, etc.)
 
 ### question
 
