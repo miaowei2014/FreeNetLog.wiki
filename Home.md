@@ -16,9 +16,9 @@ pay attention to E3-2 devices.
 
 ### Net Architecture * 
 ![architecture](https://github.com/miaowei2014/FreeNetLog/blob/master/wikipic/arch01.png)
-* Syslog is compared to other tools (for example. Nxlog), which occupies less resources, is more suitable for network devices, but its security is insufficient, so it needs to be supplemented with SSL encryption.
-* Considering that there may be too many concurrent logs to be recorded at some time, which may lead to log loss, Redis log server is introduced.
-* multiple master node for Logstash and elasticsearch service, and make use of Dockers for expansion, upgrade and maintenance.
+* Syslog tool: compared to other tools (for example. Nxlog), which occupies less resources, is more suitable for network devices, but its security is insufficient, so it needs to be supplemented with SSL encryption.
+* Redis buffer service: resolve log collision issues result in log loss, reduce the network traffic impact.
+* multiple master elasticsearch nodes, and make use of Dockers for expansion, upgrade and maintenance.
 
 ### Log content
 The contents of the logs are divided into system logs, security logs and business logs. 
