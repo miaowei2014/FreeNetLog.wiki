@@ -27,7 +27,7 @@ The contents of the logs are divided into system logs, security logs and busines
 
 Note 1: 黑匣子技术，记录系统软重启前的关键日志，如Core dump信息，异常时刻的符号表，消息栈等。
 * Security log：record attacked logs，manager access logs.
-* Business logs record necessary network transmission information (avoid recording user private information, such as User ID numbers, URLs, user and password etc.).这个日志是为网络优化服务，提高设备组网的合理性！
+* Business logs record necessary network transmission information (avoid recording user private information, such as User ID numbers, URLs, user and password etc.避免侵犯用户隐私).这个日志是为网络优化服务，提高设备组网的合理性！
 
 Note 2: Considering reduce server pressure, minimize the amount of log records.同时具备远程关闭功能，以备突发异常。
 
