@@ -25,8 +25,8 @@ pay attention to E3-2 devices.
 The contents of the logs are divided into system logs, security logs and business logs. 
 * System logs focus on system reboot, process anomalies and other related information, signals, stacks, etc. 
 Note 1: 黑匣子技术，记录系统软重启前的关键日志，如Core dump信息，已经异常时刻的符号表，消息记录等。
-* Security log：record attacked logs，access logs.
-* Business logs record necessary network transmission information (can not record privacy-related user information, such as User ID numbers, URLs, user and password etc.).
+* Security log：record attacked logs，manager access logs.
+* Business logs record necessary network transmission information (avid record user private information, such as User ID numbers, URLs, user and password etc.).这个日志是为网络优化服务，提高设备组网的合理性！
 
 Note 2: Considering reduce server pressure, minimize the amount of log records.
 Note 3: After the log system is stabilized, then expand to other services.
