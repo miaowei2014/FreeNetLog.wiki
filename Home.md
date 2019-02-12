@@ -23,13 +23,16 @@ pay attention to E3-2 devices.
 ### Log content
 The contents of the logs are divided into system logs, security logs and business logs. 
 * System logs focus on system reboot, process anomalies and other related information, signals, stacks, etc. 
-* Security log recording devices are attacked, access configuration records.
-* Business logs record necessary network transmission information (can not record privacy-related user information, such as User ID numbers, URLs, etc.).
-Note 1: Considering reducing server pressure, minimize the amount of log records.
-Note 2:After the log structure is improved and stabilized, then value-added services will be expanded.
+Note 1: 黑匣子技术，记录系统软重启前的关键日志，如Core dump信息，已经异常时刻的符号表，消息记录等。
+* Security log：record attacked logs，access logs.
+* Business logs record necessary network transmission information (can not record privacy-related user information, such as User ID numbers, URLs, user and password etc.).
+Note 2: Considering reducing server pressure, minimize the amount of log records.
+Note 3: After the log system is stabilized, then expand to other services.
 
 ### question
-* The number of log devices to be tracked, the log range to be recorded in order to calculate the capability of log servers.
+* The number of log devices to be tracked, base this parameters to calculate the capability of log servers.
 
+信息展现和审计
+如以上思考没有方向问题，以此再考虑如何展现和审计等功能。
 
 
