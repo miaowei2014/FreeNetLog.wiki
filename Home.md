@@ -10,9 +10,10 @@ pay attention to E3-2 devices.
 ![scene](https://raw.githubusercontent.com/miaowei2014/FreeNetLog/master/wikipic/scene01.png)
 **characteristics**
 * more network devices to be recorded and device location is more dispersed.
-* C runMost of the equipment to be monitored are LINUX/C network devices.
+* C runtime environment, the equipment to be monitored are LINUX/C network devices.
 * information security is more important than real-time and reliability of log data to be recorded.
-* concurrent storage of logs may have a greater impact on the log server and have a greater impact.
+* concurrent storage collision of logs may have a greater impact on the log server, result in the data missing.
+
 
 ### Net Architecture * 
 ![architecture](https://github.com/miaowei2014/FreeNetLog/blob/master/wikipic/arch01.png)
