@@ -26,13 +26,14 @@ The contents of the logs are divided into system logs, security logs and busines
 Note 1: 黑匣子技术，记录系统软重启前的关键日志，如Core dump信息，已经异常时刻的符号表，消息记录等。
 * Security log：record attacked logs，access logs.
 * Business logs record necessary network transmission information (can not record privacy-related user information, such as User ID numbers, URLs, user and password etc.).
-Note 2: Considering reducing server pressure, minimize the amount of log records.
+
+Note 2: Considering reduce server pressure, minimize the amount of log records.
 Note 3: After the log system is stabilized, then expand to other services.
 
 ### question
 * The number of log devices to be tracked, base this parameters to calculate the capability of log servers.
 
 ### 信息展现和审计
-如以上思考没有方向问题，以此再考虑如何展现和审计等功能。
+如以上思考没有方向性问题，再考虑如何展现和审计报表等功能，以提高数据检索的效率。
 
 
