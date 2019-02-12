@@ -40,6 +40,6 @@ Note 3: After the log system is stabilized, then expand to other services.
 ### 网络安全问题
 主要涉及防火墙的设计，以及日志传输加密通道的考虑，以及elk节点安全问题的关注和跟踪，再加上本身安全日志的检查，实现整体安全。
 
-### question
+### Question
 The number of log devices to be tracked, base this parameters to calculate the capability of each log server node.
 
