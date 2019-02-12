@@ -37,6 +37,9 @@ Note 3: After the log system is stabilized, then expand to other services.
 可维护行考虑
 默认情况下，不考虑elk节点升级，但如果我们所选择的节点有突然暴露的网络安全性问题，则需要紧急更新，利用docker技术，提高升级扩展的可靠性，同时利用负载均衡等办法，循序渐进的替换节点，实现服务的连续性。
 
+### 网络安全问题
+主要涉及防火墙的设计，以及日志传输加密通道的考虑，以及elk节点安全问题的关注和跟踪，再加上本身安全日志的检查，实现整体的可靠性。
+
 ### question
 * The number of log devices to be tracked, base this parameters to calculate the capability of log servers.
 
