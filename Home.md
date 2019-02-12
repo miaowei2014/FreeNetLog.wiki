@@ -1,6 +1,6 @@
 Welcome to the FreeNetLog wiki!
 
-### Requirement
+### Requirements
 * **troubleshooting**: Record important logs of network equipment for bug fix.
 * **optimization**: Find out potential network issues in advance and improve network performance.
 * **value**: Combine network data and machine learning to dig potential value.
@@ -32,7 +32,7 @@ Note 3: After the log system is stabilized, then expand to other services.
 ### question
 * The number of log devices to be tracked, base this parameters to calculate the capability of log servers.
 
-信息展现和审计
+### 信息展现和审计
 如以上思考没有方向问题，以此再考虑如何展现和审计等功能。
 
 
