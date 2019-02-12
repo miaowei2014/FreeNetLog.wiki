@@ -31,10 +31,9 @@ Note 1: 黑匣子技术，记录系统软重启前的关键日志，如Core dump
 Note 2: Considering reduce server pressure, minimize the amount of log records.
 Note 3: After the log system is stabilized, then expand to other services.
 
-### question
-* The number of log devices to be tracked, base this parameters to calculate the capability of log servers.
-
 ### 信息展现和审计
 如以上思考没有方向性问题，再考虑如何展现和审计报表等功能，以提高数据检索的效率。
 
+### question
+* The number of log devices to be tracked, base this parameters to calculate the capability of log servers.
 
