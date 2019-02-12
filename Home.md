@@ -5,7 +5,7 @@ Welcome to the FreeNetLog wiki!
 * **optimization**: Find out potential network issues in advance and improve network performance.
 * **value**: Combine network data and machine learning to dig potential value.
 
-### Scenario analysis
+### Scenario
 pay attention to E3-2 devices.
 ![scene](https://raw.githubusercontent.com/miaowei2014/FreeNetLog/master/wikipic/scene01.png)
 **characteristics**
@@ -15,7 +15,7 @@ pay attention to E3-2 devices.
 * concurrent storage collision of logs may have a greater impact on the log server, result in the data missing.
 
 
-### Net Architecture * 
+### Architecture
 ![architecture](https://github.com/miaowei2014/FreeNetLog/blob/master/wikipic/arch01.png)
 * Syslog tool: compared to other tools (for example. Nxlog), which occupies less resources, is more suitable for network devices, but its security is insufficient, so it needs to be supplemented with SSL encryption.
 * Redis buffer service: resolve log collision issues result in log loss, reduce the network traffic impact.
